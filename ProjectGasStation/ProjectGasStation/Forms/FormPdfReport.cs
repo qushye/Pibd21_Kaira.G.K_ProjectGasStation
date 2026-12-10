@@ -8,7 +8,8 @@ namespace ProjectGasStation.Forms
 
         private readonly DateTimePicker _datePicker = new()
         {
-            Format = DateTimePickerFormat.Short,
+            Format = DateTimePickerFormat.Custom,
+            CustomFormat = "dd.MM.yyyy",
             Width = 160
         };
 
@@ -17,7 +18,7 @@ namespace ProjectGasStation.Forms
             _report = report ?? throw new ArgumentNullException(nameof(report));
 
             Text = "Отчёт: диаграмма в PDF";
-            ClientSize = new Size(380, 240);
+            ClientSize = new Size(420, 360);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;

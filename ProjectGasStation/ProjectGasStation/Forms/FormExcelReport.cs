@@ -15,13 +15,15 @@ namespace ProjectGasStation.Forms
 
         private readonly DateTimePicker _dateFromPicker = new()
         {
-            Format = DateTimePickerFormat.Short,
+            Format = DateTimePickerFormat.Custom,
+            CustomFormat = "dd.MM.yyyy",
             Width = 160
         };
 
         private readonly DateTimePicker _dateToPicker = new()
         {
-            Format = DateTimePickerFormat.Short,
+            Format = DateTimePickerFormat.Custom,
+            CustomFormat = "dd.MM.yyyy",
             Width = 160
         };
 
@@ -31,7 +33,7 @@ namespace ProjectGasStation.Forms
             ArgumentNullException.ThrowIfNull(sellerRepository);
 
             Text = "Отчёт: операции в Excel";
-            ClientSize = new Size(420, 320);
+            ClientSize = new Size(480, 430);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;

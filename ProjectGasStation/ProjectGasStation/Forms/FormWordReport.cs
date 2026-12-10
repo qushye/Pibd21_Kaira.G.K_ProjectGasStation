@@ -32,7 +32,7 @@ namespace ProjectGasStation.Forms
             _report = report ?? throw new ArgumentNullException(nameof(report));
 
             Text = "Отчёт: справочники в Word";
-            ClientSize = new Size(380, 280);
+            ClientSize = new Size(420, 380);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
