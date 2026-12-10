@@ -3,6 +3,7 @@ using Microsoft.Extensions.Logging;
 using ProjectGasStation.Data;
 using ProjectGasStation.Repositories;
 using ProjectGasStation.Repositories.Implementations;
+using ProjectGasStation.Reports;
 using Serilog;
 using Unity;
 using Unity.Lifetime;
@@ -33,6 +34,9 @@ namespace ProjectGasStation
             container.RegisterType<IFuelRepository, FuelRepository>(new TransientLifetimeManager());
             container.RegisterType<IFuelSaleRepository, FuelSaleRepository>(new TransientLifetimeManager());
             container.RegisterType<IFuelSupplyRepository, FuelSupplyRepository>(new TransientLifetimeManager());
+            container.RegisterType<WordReferenceReport>(new TransientLifetimeManager());
+            container.RegisterType<ExcelOperationsReport>(new TransientLifetimeManager());
+            container.RegisterType<PdfSalesChartReport>(new TransientLifetimeManager());
 
             return container;
         }
