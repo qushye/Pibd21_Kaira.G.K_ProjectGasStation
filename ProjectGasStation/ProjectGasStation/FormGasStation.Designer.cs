@@ -1,4 +1,4 @@
-﻿using System.Xml.Linq;
+using System.Xml.Linq;
 using static System.Net.Mime.MediaTypeNames;
 
 namespace ProjectGasStation
@@ -27,6 +27,9 @@ namespace ProjectGasStation
             fuelSalesToolStripMenuItem = new ToolStripMenuItem();
             fuelSuppliesToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
+            wordReportToolStripMenuItem = new ToolStripMenuItem();
+            excelReportToolStripMenuItem = new ToolStripMenuItem();
+            pdfReportToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
             SuspendLayout();
             // 
@@ -91,9 +94,31 @@ namespace ProjectGasStation
             // 
             // reportsToolStripMenuItem
             // 
+            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { wordReportToolStripMenuItem, excelReportToolStripMenuItem, pdfReportToolStripMenuItem });
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
             reportsToolStripMenuItem.Text = "Отчеты";
+            // 
+            // wordReportToolStripMenuItem
+            // 
+            wordReportToolStripMenuItem.Name = "wordReportToolStripMenuItem";
+            wordReportToolStripMenuItem.Size = new Size(220, 22);
+            wordReportToolStripMenuItem.Text = "Справочники в Word";
+            wordReportToolStripMenuItem.Click += WordReportToolStripMenuItem_Click;
+            // 
+            // excelReportToolStripMenuItem
+            // 
+            excelReportToolStripMenuItem.Name = "excelReportToolStripMenuItem";
+            excelReportToolStripMenuItem.Size = new Size(220, 22);
+            excelReportToolStripMenuItem.Text = "Операции в Excel";
+            excelReportToolStripMenuItem.Click += ExcelReportToolStripMenuItem_Click;
+            // 
+            // pdfReportToolStripMenuItem
+            // 
+            pdfReportToolStripMenuItem.Name = "pdfReportToolStripMenuItem";
+            pdfReportToolStripMenuItem.Size = new Size(220, 22);
+            pdfReportToolStripMenuItem.Text = "Диаграмма в PDF";
+            pdfReportToolStripMenuItem.Click += PdfReportToolStripMenuItem_Click;
             // 
             // FormGasStation
             // 
@@ -120,5 +145,8 @@ namespace ProjectGasStation
         private ToolStripMenuItem fuelSalesToolStripMenuItem;
         private ToolStripMenuItem fuelSuppliesToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
+        private ToolStripMenuItem wordReportToolStripMenuItem;
+        private ToolStripMenuItem excelReportToolStripMenuItem;
+        private ToolStripMenuItem pdfReportToolStripMenuItem;
     }
 }

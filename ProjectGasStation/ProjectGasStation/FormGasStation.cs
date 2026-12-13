@@ -72,5 +72,41 @@ namespace ProjectGasStation
                 MessageBox.Show(ex.Message, "Ошибка при загрузке", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void WordReportToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                _container.Resolve<FormWordReport>().ShowDialog();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при открытии отчёта", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void ExcelReportToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                _container.Resolve<FormExcelReport>().ShowDialog();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при открытии отчёта", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void PdfReportToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                _container.Resolve<FormPdfReport>().ShowDialog();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при открытии отчёта", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
     }
 }
